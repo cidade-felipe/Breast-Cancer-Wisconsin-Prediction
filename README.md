@@ -72,7 +72,7 @@ Os notebooks usam caminhos relativos à pasta `notebooks`; por isso, mantenha a 
 
 ## Dados e pré-processamento
 
-O notebook de preparação baixa o dataset `uciml/breast-cancer-wisconsin-data` pelo KaggleHub. O arquivo de origem é esperado como `data.csv` e é copiado para `data/raw/`. A versão processada é gravada em `data/processed/breast_cancer_wisconsin.csv`.
+O notebook de preparação baixa pelo KaggleHub o dataset [Breast Cancer Wisconsin (Diagnostic)](https://www.kaggle.com/datasets/uciml/breast-cancer-wisconsin-data). O arquivo de origem é esperado como `data.csv` e é copiado para `data/raw/`. A versão processada é gravada em `data/processed/breast_cancer_wisconsin.csv`.
 
 O diagnóstico é codificado como `1` para maligno e `0` para benigno. Para os arquivos `pickle` usados no treinamento, o notebook remove a coluna de identificador e separa os atributos (`features`) do alvo (`target`). A divisão usada no notebook de modelos reserva 30% para teste, com estratificação e `random_state=42`.
 
