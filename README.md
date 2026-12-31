@@ -34,7 +34,7 @@ As dependências Python declaradas estão em [`requirements.txt`](requirements.t
 - Acesso à internet na etapa de download via KaggleHub.
 - Jupyter Notebook ou JupyterLab para executar os notebooks.
 
-O arquivo de dependências lista as bibliotecas do projeto, mas não fixa uma versão mínima do Python nem inclui `notebook` ou `jupyterlab`. Instale uma dessas ferramentas separadamente caso ainda não esteja disponível.
+O arquivo de dependências inclui o Jupyter Notebook, mas não fixa uma versão mínima do Python nem inclui o JupyterLab.
 
 ## Instalação
 
@@ -44,7 +44,6 @@ Na raiz do repositório, crie e ative um ambiente virtual. No Windows PowerShell
 py -m venv .venv
 .\.venv\Scripts\Activate.ps1
 python -m pip install -r requirements.txt
-python -m pip install notebook
 ```
 
 No macOS ou Linux:
@@ -53,7 +52,6 @@ No macOS ou Linux:
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
-python -m pip install notebook
 ```
 
 ## Como executar
